@@ -1,3 +1,4 @@
+import React from "react";
 import GameCard from './GameCard.jsx';
 const games = [
  {id:1,name:'Minecraft',emoji:'⛏️',players:'1+',rating:'4.8',genre:'Песочница'},
